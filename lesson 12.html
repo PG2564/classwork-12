@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>box model</title>
+   <style>
+    P{
+        background-color: blue;
+        margin: 100px;
+        padding-top: 100px;
+        padding-right: 100px;
+        padding-bottom: 100px;
+        padding-left: 100px;
+        border: 20px violet;
+    } 
+    .parent{
+        display: flex;
+        justify-content: space-evenly;
+        flex-direction: row-reverse;
+        gap:100px;
+    }
+.box1{
+    height: 200px;
+    width: 300px;
+    background-color: skyblue;
+    border: 20px solid springgreen;
+}
+.box2{
+    height: 200px;
+    width: 300px;
+    background-color:aqua;
+    border: 20px solid turquoise;
+}
+   </style>
+</head>
+<body>
+    <p>hello world</p>
+    <div class="parent">
+    <div class="box1">weeeeee</div>
+    <div class="box2">yeeeeeeeeeeeeeee</div>
+    </div>
+</body>
+</html>
